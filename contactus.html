@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Antoniades</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="index.html" class="custom-back-btn">
+        <span class="btn-line"></span>
+        <span class="btn-text">Back to Sanctuary</span>
+    </a>
+
+    <section class="contact-container">
+        <div class="hero-side">
+            <div class="hero-content">
+                <h1 class="royal-title">Connect with <span>US</span></h1>
+                <p class="hero-subtext">Your voice helps our gardens grow. Whether you have a suggestion for US or a concern to address, we are here to listen.</p>
+                
+                <div class="info-grid">
+                    <div class="info-item">
+                        <small>Location</small>
+                        <p>Antoniadis Garden, Smouha</p>
+                    </div>
+                    <div class="info-item">
+                        <small>Email</small>
+                        <p>support@antoniades.eg</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-side">
+            <form class="antoniades-form">
+                <h2 class="section-subtitle">Send a Message</h2>
+                
+                <div class="input-group-row">
+                    <div class="field-container">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name">Full Name</label>
+                    </div>
+                    <div class="field-container">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">Email Address</label>
+                    </div>
+                </div>
+
+                <div class="field-container full-width">
+                    <select id="reason" required>
+                        <option value="" disabled selected>Nature of Inquiry</option>
+                        <option value="suggestion">A New Suggestion</option>
+                        <option value="complaint">Report a Complaint</option>
+                        <option value="other">General Inquiry</option>
+                    </select>
+                </div>
+
+                <div class="field-container full-width">
+                    <textarea id="message" rows="4" required placeholder=" "></textarea>
+                    <label for="message">How can we help you grow?</label>
+                </div>
+
+                <button type="submit" class="royal-submit">
+                    <span>Submit Request</span>
+                    <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1

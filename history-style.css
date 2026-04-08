@@ -1,0 +1,95 @@
+:root {
+    --bg-color: #faf7f2;
+    --text-color: #2a3d31;
+    --accent-color: #b5835a;
+    --gold-fade: #d4a017;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: 'Montserrat', sans-serif;
+    color: var(--text-color);
+    overflow-x: hidden;
+}
+
+
+.back-btn {
+    position: fixed;
+    top: 30px;
+    left: 30px;
+    font-size: 2rem;
+    color: var(--text-color);
+    text-decoration: none;
+    z-index: 100;
+    transition: 0.3s;
+}
+.back-btn:hover { color: var(--accent-color); transform: scale(1.1); }
+
+
+.history-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+    font-style: italic;
+    color: var(--accent-color);
+    margin-bottom: 25px;
+}
+
+.history-text {
+    line-height: 1.8;
+    font-size: 1.05rem;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+
+.img-wrapper {
+    position: relative;
+    padding: 20px;
+}
+
+.history-img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 5px;
+    filter: sepia(20%) grayscale(10%);
+    transition: 0.5s ease;
+}
+
+.history-img:hover {
+    filter: sepia(0%) grayscale(0%);
+    transform: scale(1.02);
+}
+
+.main-shadow {
+    box-shadow: 20px 20px 0px var(--accent-color);
+}
+
+.year-label {
+    position: absolute;
+    bottom: -10px;
+    right: 0;
+    background: var(--text-color);
+    color: white;
+    padding: 10px 30px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    transform: rotate(-2deg);
+}
+
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.row {
+    animation: fadeInUp 1s ease forwards;
+}
+
+
+@media (max-width: 991px) {
+    .history-img { height: 350px; }
+    .history-title { font-size: 2.2rem; }
+    .main-shadow { box-shadow: 10px 10px 0px var(--accent-color); }
+}
